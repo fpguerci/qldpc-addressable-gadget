@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Addressable gate-based logical gadget for qLDPC codes: simulation code"
+authors:
+  - family-names: Guerci
+    given-names: Francesco Paolo
+preferred-citation:
+  type: article
+  title: "Addressable gate-based logical computation with quantum LDPC codes"
+  authors:
+    - family-names: Pecorari
+      given-names: Laura
+    - family-names: Guerci
+      given-names: Francesco Paolo
+    - family-names: Perrin
+      given-names: Hugo
+    - family-names: Pupillo
+      given-names: Guido
+  year: 2025
+  identifiers:
+    - type: other
+      value: "arXiv:2511.06124"
+  url: "https://arxiv.org/abs/2511.06124"

@@ -1,0 +1,7 @@
+numpy>=2.2
+scipy>=1.16
+ldpc>=2.3
+stim>=1.15
+sinter>=1.15
+galois>=0.4
+matplotlib>=3.10

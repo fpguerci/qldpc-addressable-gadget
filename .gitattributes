@@ -1,0 +1,4 @@
+# The paper sources are kept byte-identical (their md5 is checked by verification/paper_sources.py):
+# no line-ending conversion on checkout.
+paper_sources/** -text
+bacon_shor/** -text
